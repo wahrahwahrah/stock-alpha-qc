@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stock-alpha-qc"
+version = "0.1.0"
+description = "Quality control for stock-market transparent PNG assets: alpha/halo checks, contact sheets and title/keyword metadata validation."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+authors = [{ name = "Seokjong Yoon" }]
+keywords = ["stock", "png", "alpha", "transparency", "assets", "contact-sheet", "qc"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: End Users/Desktop",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Topic :: Multimedia :: Graphics",
+]
+dependencies = ["numpy>=1.22", "Pillow>=9.1"]
+
+[project.scripts]
+stock-alpha-qc = "stock_alpha_qc.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["stock_alpha_qc*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

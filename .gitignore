@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+build/
+dist/
+
+# Tooling
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Generated reports, sheets and samples
+report/
+sheets/
+out/
+samples/synthetic-assets/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
